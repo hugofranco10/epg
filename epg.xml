@@ -1634,46 +1634,7 @@
 <programme start="20261229114800 +0000" stop="20261229120000 +0000" channel="Euronews"><title>Cult</title><sub-title /><episode-num system="xmltv_ns" /></programme>
 <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="Euronews"><title>Al despertar Europa</title><sub-title /><episode-num system="xmltv_ns" /></programme>
 <programme start="20261229123000 +0000" stop="20261229124200 +0000" channel="Euronews"><title>Al despertar Europa</title><sub-title /><episode-num system="xmltv_ns" /></programme>
-<programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Sol">
-    <title lang="es">Programación de noche</title>
-    <category lang="es">Radio</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="PowerMax">
-    <title lang="es">Sin programación</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Next">
-    <title lang="es">Programación de noche</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Chacra">
-    <title lang="es">La red del campo</title>
-    <category lang="es">Agro</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Taste">
-    <title lang="es">Comida y viajes</title>
-    <category lang="es">Cocina</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="F10">
-    <title lang="es">Películas</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Litus">
-    <title lang="es">Programación de noche</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261226160000 +0000" stop="20261226230000 +0000" channel="Rafaela">
-    <title lang="es">Música de radio</title>
-    <category lang="es">Música</category>
-  </programme><programme start="20261226230000 +0000" stop="20261227030000 +0000" channel="Rafaela">
-    <title lang="es">Reciclando historias</title>
-    <category lang="es">Radio</category>
-  </programme><programme start="20261226190000 +0000" stop="20261226230000 +0000" channel="Aire">
-    <title lang="es">Por ahora</title>
-    <category lang="es">Radio</category>
-  </programme><programme start="20261226230000 +0000" stop="20261227030000 +0000" channel="Aire">
-    <title lang="es">¿Dónde está el piloto?</title>
-    <category lang="es">Deportes</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="22Web">
-    <title lang="es">Variedades</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261226210000 +0000" stop="20261227030000 +0000" channel="Perfil">
-    <title lang="es">Variedades</title>
-    <category lang="es">Otros</category>
-  </programme><programme start="20261227030000 +0000" stop="20261227090000 +0000" channel="Sol">
+<programme start="20261227030000 +0000" stop="20261227090000 +0000" channel="Sol">
     <title lang="es">Programación de madrugada</title>
     <category lang="es">Radio</category>
   </programme><programme start="20261227090000 +0000" stop="20261227150000 +0000" channel="Sol">
@@ -2144,6 +2105,9 @@
   </programme><programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Sol">
     <title lang="es">La tercera de Sol</title>
     <category lang="es">Radio</category>
+  </programme><programme start="20261229220000 +0000" stop="20261230030000 +0000" channel="Sol">
+    <title lang="es">Programación de noche</title>
+    <category lang="es">Radio</category>
   </programme><programme start="20261229030000 +0000" stop="20261229080000 +0000" channel="PowerMax">
     <title lang="es">Sin programación</title>
     <category lang="es">Otros</category>
@@ -2171,6 +2135,12 @@
   </programme><programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="PowerMax">
     <title lang="es">Todos para uno</title>
     <category lang="es">Radio</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="PowerMax">
+    <title lang="es">Frecuencia retro</title>
+    <category lang="es">Radio</category>
+  </programme><programme start="20261230000000 +0000" stop="20261230030000 +0000" channel="PowerMax">
+    <title lang="es">Sin programación</title>
+    <category lang="es">Otros</category>
   </programme><programme start="20261229030000 +0000" stop="20261229100000 +0000" channel="Next">
     <title lang="es">Programación de madrugada</title>
     <category lang="es">Otros</category>
@@ -2188,6 +2158,15 @@
     <category lang="es">Deportes</category>
   </programme><programme start="20261229180000 +0000" stop="20261229220000 +0000" channel="Next">
     <title lang="es">Programación de tarde</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="Next">
+    <title lang="es">Sin Rebajes</title>
+    <category lang="es">Deportes</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="Next">
+    <title lang="es">+ Noticias</title>
+    <category lang="es">Noticiero</category>
+  </programme><programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="Next">
+    <title lang="es">Programación de noche</title>
     <category lang="es">Otros</category>
   </programme><programme start="20261229030000 +0000" stop="20261229090000 +0000" channel="Chacra">
     <title lang="es">La red del campo</title>
@@ -2240,6 +2219,15 @@
   </programme><programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="F10">
     <title lang="es">Programación de tarde</title>
     <category lang="es">Otros</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="F10">
+    <title lang="es">F10 Noticias - Edición central</title>
+    <category lang="es">Noticiero</category>
+  </programme><programme start="20261230010000 +0000" stop="20261230023000 +0000" channel="F10">
+    <title lang="es">Titanes</title>
+    <category lang="es">Entretenimiento</category>
+  </programme><programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="F10">
+    <title lang="es">Programación de noche</title>
+    <category lang="es">Otros</category>
   </programme><programme start="20261229030000 +0000" stop="20261229080000 +0000" channel="Litus">
     <title lang="es">Programación de madrugada</title>
     <category lang="es">Otros</category>
@@ -2267,6 +2255,15 @@
   </programme><programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Litus">
     <title lang="es">10 en deportes</title>
     <category lang="es">Deportes</category>
+  </programme><programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="Litus">
+    <title lang="es">Algo pasó</title>
+    <category lang="es">Radio</category>
+  </programme><programme start="20261229230000 +0000" stop="20261229231500 +0000" channel="Litus">
+    <title lang="es">Panorama informativo</title>
+    <category lang="es">Radio</category>
+  </programme><programme start="20261229231500 +0000" stop="20261230030000 +0000" channel="Litus">
+    <title lang="es">Programación de noche</title>
+    <category lang="es">Radio</category>
   </programme><programme start="20261229030000 +0000" stop="20261229090000 +0000" channel="Rafaela">
     <title lang="es">Sin programación</title>
     <category lang="es">Otros</category>
@@ -2285,6 +2282,9 @@
   </programme><programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="Rafaela">
     <title lang="es">Nunca es Tarde</title>
     <category lang="es">Radio</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230030000 +0000" channel="Rafaela">
+    <title lang="es">Música de Radio</title>
+    <category lang="es">Música</category>
   </programme><programme start="20261229030000 +0000" stop="20261229080000 +0000" channel="Aire">
     <title lang="es">La noche al Aire</title>
     <category lang="es">Radio</category>
@@ -2305,6 +2305,12 @@
     <category lang="es">Radio</category>
   </programme><programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="Aire">
     <title lang="es">Una tarde a la vez</title>
+    <category lang="es">Radio</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="Aire">
+    <title lang="es">Dale, dale deportivo</title>
+    <category lang="es">Deportes</category>
+  </programme><programme start="20261230000000 +0000" stop="20261230030000 +0000" channel="Aire">
+    <title lang="es">VIVO AIRE</title>
     <category lang="es">Radio</category>
   </programme><programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="22Web">
     <title lang="es">Algo que contar</title>
@@ -2330,6 +2336,15 @@
   </programme><programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="22Web">
     <title lang="es">Estamos de vuelta</title>
     <category lang="es">Periodístico</category>
+  </programme><programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="22Web">
+    <title lang="es">22 Noticias</title>
+    <category lang="es">Noticiero</category>
+  </programme><programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="22Web">
+    <title lang="es">La revancha del 1</title>
+    <category lang="es">Periodístico</category>
+  </programme><programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="22Web">
+    <title lang="es">Moranza</title>
+    <category lang="es">Periodístico</category>
   </programme><programme start="20261229030000 +0000" stop="20261229110000 +0000" channel="Perfil">
     <title lang="es">Repetición</title>
     <category lang="es">Otros</category>
@@ -2351,4 +2366,49 @@
   </programme><programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Perfil">
     <title lang="es">Ronda de escritores</title>
     <category lang="es">Periodístico</category>
+  </programme><programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="Perfil">
+    <title lang="es">Ronda de editores</title>
+    <category lang="es">Periodístico</category>
+  </programme><programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="Perfil">
+    <title lang="es">QR!</title>
+    <category lang="es">Periodístico</category>
+  </programme><programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Perfil">
+    <title lang="es">Periodismo puro</title>
+    <category lang="es">Entrevistas</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230090000 +0000" channel="Sol">
+    <title lang="es">Sin programación</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230080000 +0000" channel="PowerMax">
+    <title lang="es">Sin programación</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230100000 +0000" channel="Next">
+    <title lang="es">Programación de madrugada</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230090000 +0000" channel="Chacra">
+    <title lang="es">La red del campo</title>
+    <category lang="es">Agro</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230090000 +0000" channel="Taste">
+    <title lang="es">Comida y viajes</title>
+    <category lang="es">Cocina</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230100000 +0000" channel="F10">
+    <title lang="es">Programación de madrugada</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230080000 +0000" channel="Litus">
+    <title lang="es">Programación de madrugada</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230090000 +0000" channel="Rafaela">
+    <title lang="es">Sin programación</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230080000 +0000" channel="Aire">
+    <title lang="es">La noche al Aire</title>
+    <category lang="es">Radio</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="22Web">
+    <title lang="es">Algo que contar</title>
+    <category lang="es">Periodístico</category>
+  </programme><programme start="20261230033000 +0000" stop="20261230090000 +0000" channel="22Web">
+    <title lang="es">Repetición</title>
+    <category lang="es">Otros</category>
+  </programme><programme start="20261230030000 +0000" stop="20261230110000 +0000" channel="Perfil">
+    <title lang="es">Repetición</title>
+    <category lang="es">Otros</category>
   </programme></tv>
